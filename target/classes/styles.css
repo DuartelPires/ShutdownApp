@@ -1,0 +1,219 @@
+.root {
+    /* "Segoe UI" é a fonte de sistema do Windows que corresponde
+         ao "ui-sans-serif" da tua lista web. */
+    -fx-font-family: "Segoe UI", "Helvetica Neue", "Arial";
+}
+
+.root-container {
+    -fx-background-color: linear-gradient(
+            to bottom right,
+            #07071e 0%,
+            #0b0c27 50%,
+            #0f132c 100%
+    );
+    -fx-border-color: rgba(255, 255, 255, 0.2);
+    -fx-border-width: 1px;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 20, 0, 0, 10);
+}
+
+.title-bar {
+    -fx-background-color: rgba(255, 255, 255, 0.03);
+    -fx-border-color: transparent transparent rgba(255, 255, 255, 0.1) transparent;
+    -fx-border-width: 1px;
+    -fx-background-radius: 20px 20px 0 0;
+    -fx-border-radius: 20px 20px 0 0;
+}
+
+.close-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #aaaaaa;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-font-size: 14px;
+}
+.close-button:hover {
+    -fx-background-color: #e81123;
+    -fx-text-fill: white;
+}
+
+/* Título Principal */
+.title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+/* Labels Pequenas dos Inputs (HOURS, MIN, SEC) */
+.input-label {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #62748e; /* Azul acinzentado escuro */
+}
+
+/* Labels de Cabeçalho de Secção (QUICK SELECT) */
+.section-header {
+    -fx-font-size: 13px;
+    -fx-text-fill: #90a1b9; /* Azul acinzentado claro */
+    -fx-padding: 2px 0 0 0;
+    -fx-letter-spacing: 0.5px;
+}
+
+/* Inputs de Texto */
+.text-field {
+    -fx-background-color: #131831;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 18px;
+    -fx-prompt-text-fill: white;
+    -fx-background-radius: 5px;
+    -fx-alignment: center;
+    -fx-border-style: solid;
+    -fx-border-color: #202840;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-min-height: 80px;
+    -fx-pref-height: 80px;
+}
+.text-field:focused {
+    -fx-border-color: white;
+}
+
+/* --- QUICK BUTTONS --- */
+.quickButton {
+    -fx-background-color: #0d1029;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-border-style: solid;
+    -fx-border-color: #202840;
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+    -fx-padding: 8px 0;
+}
+
+/* Botão Hover (Fundo) */
+.quickButton:hover {
+    -fx-text-fill: black;
+    -fx-border-color: #462b77;
+    -fx-background-color: #192038;
+}
+
+/* Ícone dentro do Quick Button (Relógio) */
+.quick-icon {
+    -fx-text-fill: #90a1b9; /* Cor combinada com o texto */
+    -fx-font-size: 18px;
+    /* AQUI MANTEMOS O EMOJI, senão o ícone do relógio pode falhar */
+    -fx-font-family: "Segoe UI Emoji";
+    -fx-padding: 0 2px 0 0;
+}
+
+/* Texto dentro do Quick Button (30 min) */
+.quick-text {
+    -fx-text-fill: #90a1b9; /* Cor combinada */
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 2px 0 0 0;
+}
+
+/* Hover Effects */
+.quickButton:hover .quick-icon {
+    -fx-text-fill: black;
+}
+.quickButton:hover .quick-text {
+    -fx-text-fill: black;
+}
+
+/* --- START BUTTON --- */
+#action-button {
+    -fx-background-color: linear-gradient(
+            to right,
+            rgba(229, 0, 26, 1) 0%,
+            rgba(207, 44, 105, 1) 25%,
+            rgba(189, 55, 152, 1) 50%,
+            rgba(169, 51, 200, 1) 75%,
+            rgba(131, 25, 207, 1) 100%
+    );
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-min-height: 48px;
+    -fx-pref-height: 48px;
+    -fx-padding: 10px;
+}
+#action-button:hover {
+    -fx-effect: innershadow(gaussian, rgba(0, 0, 0, 0.25), 100, 0, 0, 0);
+}
+
+.btn-icon {
+    -fx-font-size: 18px;
+    -fx-text-fill: white;
+    -fx-padding: -2 0 0 0;
+}
+
+.btn-text {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.timer-numbers {
+    -fx-font-size: 82px;
+    -fx-font-weight: bold;
+    -fx-tabular-nums: proportional-nums; /* Para números mais bonitos */
+    -fx-text-fill: linear-gradient(to right, #f87171, #c084fc, #f87171);
+}
+.glow-background {
+    -fx-background-color: linear-gradient(
+            to right,
+            rgba(239, 68, 68, 0.2),
+            rgba(168, 85, 247, 0.2)
+    );
+}
+
+.timer-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #54607c;
+}
+
+.progress-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #54607c;
+}
+
+.back-button {
+    -fx-background-color: #10112a;
+    -fx-border-style: solid;
+    -fx-border-color: #222840;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-min-height: 48px;
+    -fx-pref-height: 48px;
+    -fx-padding: 10px;
+}
+
+.back-button:hover {
+    -fx-border-color: #8b1928;
+    -fx-background-color: rgba(252, 99, 103, 0.2);
+}
+
+.backBtn-icon {
+    -fx-font-size: 18px;
+    -fx-text-fill: white;
+    -fx-padding: -2 0 0 0;
+}
+
+.backBtn-text {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.back-button:hover .backBtn-text {
+    -fx-text-fill: #fc6367;
+}
+
+.back-button:hover .backBtn-icon {
+    -fx-text-fill: #fc6367;
+}
